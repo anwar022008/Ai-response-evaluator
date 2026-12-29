@@ -55,14 +55,12 @@ AI_response_evaluator/
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-│
 ├── data/
 ├── screenshots/
 │   ├── home.jpeg
 │   ├── results.jpeg
 │   ├── history.jpeg
 │   └── analytics.jpeg
-│
 └── tests/
     └── test_evaluator.py
 
