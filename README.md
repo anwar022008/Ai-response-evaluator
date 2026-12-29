@@ -45,22 +45,6 @@ It records evaluation scores, reviewer rationales, and evaluation history to sup
 ### Analytics Dashboard
 ![Analytics](screenshots/analytics.jpeg)
 
-Home Page
-
-"Home Page" (screenshots/home.jpeg)
-
-Evaluation Results
-
-"Results" (screenshots/results.jpeg)
-
-Evaluation History
-
-"History" (screenshots/history.jpeg)
-
-Analytics Dashboard
-
-"Analytics" (screenshots/analytics.jpeg)
-
 📂 Project Structure
 
 AI_response_evaluator/
