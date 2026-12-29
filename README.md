@@ -48,35 +48,21 @@ It records evaluation scores, reviewer rationales, and evaluation history to sup
 📂 Project Structure
 
 AI_response_evaluator/
-
 │
-
 ├── app.py
-
 ├── database.py
-
 ├── evaluator.py
-
 ├── requirements.txt
-
 ├── README.md
-
 ├── .gitignore
-
 ├── data/
-
 ├── screenshots/
-
 │   ├── home.jpeg
-
 │   ├── results.jpeg
-
 │   ├── history.jpeg
-
 │   └── analytics.jpeg
-
-└── tests/      
-      └── test_evaluator.py
+└── tests/
+    └── test_evaluator.py
 
 ⚙️ Installation and Setup
 
