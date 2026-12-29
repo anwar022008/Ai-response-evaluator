@@ -46,7 +46,6 @@ It records evaluation scores, reviewer rationales, and evaluation history to sup
 ![Analytics](screenshots/analytics.jpeg)
 
 📂 Project Structure
-
 AI_response_evaluator/
 │
 ├── app.py
