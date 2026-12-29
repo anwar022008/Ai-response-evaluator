@@ -31,6 +31,19 @@ It records evaluation scores, reviewer rationales, and evaluation history to sup
 - Git and GitHub
 
 📸 Application Screenshots
+## Application Screenshots
+
+### Home Page
+![Home](screenshots/home.jpeg)
+
+### Evaluation Results
+![Results](screenshots/results.jpeg)
+
+### Evaluation History
+![History](screenshots/history.jpeg)
+
+### Analytics Dashboard
+![Analytics](screenshots/analytics.jpeg)
 
 Home Page
 
