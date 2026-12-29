@@ -1,30 +1,25 @@
 🤖 AI Response Evaluator & Rubric Testing System
 
-A Python-based Streamlit application for comparing and evaluating two AI-generated responses using a consistent, human-reviewed scoring rubric.
+A Python-based Streamlit application designed to compare and evaluate two AI-generated responses using a consistent, human-reviewed scoring rubric.
 
 🚀 Project Overview
 
-The AI Response Evaluator helps reviewers compare AI-generated responses based on quality criteria and identify which response performs better.
+The AI Response Evaluator helps reviewers compare two AI-generated answers based on accuracy, relevance, completeness, clarity, and instruction following.
 
-It records reviewer scores, evaluation rationales, and comparison results for future analysis.
+It records evaluation scores, reviewer rationales, and evaluation history to support consistent human evaluation.
 
 ✨ Key Features
 
 - Compare two AI-generated responses.
-- Evaluate responses using five criteria:
-  - Accuracy
-  - Relevance
-  - Completeness
-  - Clarity
-  - Instruction Following
-- Score each criterion from 1 to 5.
+- Score responses using five evaluation criteria.
 - Calculate total scores out of 25.
-- Identify the winning response or a tie.
-- Record reviewer rationales and notes.
-- Flag responses that require fact-checking.
+- Identify the higher-scoring response or a tie.
+- Record reviewer rationales.
+- Flag responses that need fact-checking.
 - Store evaluation history using SQLite.
-- View evaluation analytics and score comparisons.
+- View evaluation analytics and charts.
 - Export evaluation history as CSV.
+- Delete saved evaluations.
 
 🛠️ Technologies Used
 
@@ -33,8 +28,25 @@ It records reviewer scores, evaluation rationales, and comparison results for fu
 - SQLite
 - Pandas
 - Plotly
-- Unittest
 - Git and GitHub
+
+📸 Application Screenshots
+
+Home Page
+
+"Home Page" (screenshots/home.jpeg)
+
+Evaluation Results
+
+"Results" (screenshots/results.jpeg)
+
+Evaluation History
+
+"History" (screenshots/history.jpeg)
+
+Analytics Dashboard
+
+"Analytics" (screenshots/analytics.jpeg)
 
 📂 Project Structure
 
@@ -48,7 +60,11 @@ AI_response_evaluator/
 ├── .gitignore
 │
 ├── data/
-│   └── evaluation_data.csv
+├── screenshots/
+│   ├── home.jpeg
+│   ├── results.jpeg
+│   ├── history.jpeg
+│   └── analytics.jpeg
 │
 └── tests/
     └── test_evaluator.py
@@ -58,65 +74,62 @@ AI_response_evaluator/
 1. Clone the repository
 
 git clone https://github.com/anwar022008/AI-response-evaluator.git
-
-2. Navigate to the project folder
-
 cd AI-response-evaluator
 
-3. Create a virtual environment
+2. Create a virtual environment
 
 python -m venv venv
 
-4. Activate the environment
+3. Activate the environment
 
-Windows PowerShell:
+Windows:
 
-.\venv\Scripts\Activate.ps1
+venv\Scripts\activate
 
-5. Install dependencies
+4. Install dependencies
 
 pip install -r requirements.txt
 
-6. Run the application
+5. Run the application
 
 streamlit run app.py
 
-Open the local URL displayed in your terminal, usually:
-
-http://localhost:8501
+Open the local URL displayed in your terminal.
 
 🧪 Run Tests
 
 python -m unittest discover -s tests -v
 
-📊 Evaluation Methodology
+🎯 Learning Outcomes
 
-Each response is evaluated using five criteria, with a maximum of five points per criterion.
-
-Maximum score: 25 points
-
-The application compares total scores and identifies the higher-scoring response or a tie.
+- Python application development
+- Database integration using SQLite
+- Building interactive dashboards with Streamlit
+- Data visualization using Plotly
+- Writing and running unit tests
+- Version control using Git and GitHub
+- Designing structured human-reviewed AI evaluation workflows
 
 ⚠️ Important Note
 
-This application records human reviewer judgments. It does not independently verify factual accuracy or automatically detect hallucinations. Reviewers should check factual claims against reliable evidence before assigning accuracy scores.
+This application records human reviewer scores and rationales. It does not independently verify facts or automatically detect hallucinations.
 
-🎯 Project Goals
+🔮 Future Improvements
 
-- Improve consistency in AI response evaluation.
-- Support structured human review.
-- Identify differences in response quality.
-- Maintain evaluation history.
-- Support future AI quality assessment workflows.
+- Claim-level evidence verification.
+- Inter-annotator agreement measurement.
+- Reviewer disagreement analysis.
+- AI-assisted evaluation support.
+- Improved evaluation and ranking metrics.
 
 👩‍💻 Author
 
 Anwar Sha
 
-B.E. Computer Science Engineering Student
+B.E. Computer Science Engineering Student | Python Developer | AI Evaluator
 
-Interested in Python Development, AI Evaluation, and AI Quality Assessment.
+GitHub: https://github.com/anwar022008
 
-🔗 GitHub Repository
+---
 
-"AI Response Evaluator" (https://github.com/anwar022008/AI-response-evaluator)
+⭐ If you find this project useful, consider giving the repository a star!
