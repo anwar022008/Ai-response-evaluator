@@ -64,7 +64,6 @@ Analytics Dashboard
 📂 Project Structure
 
 AI_response_evaluator/
-
 │
 ├── app.py
 ├── database.py
